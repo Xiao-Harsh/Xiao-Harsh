@@ -130,7 +130,7 @@
 (function() {
   var stats = [
     { label: 'Repos', value: '15', color: '#60a5fa' },
-    { label: 'Account Age', value: '750', color: '#a78bfa' },
+    { label: 'Account Age', value: '751', color: '#a78bfa' },
     { label: 'Commits', value: '160', color: '#34d399' },
   ];
 
