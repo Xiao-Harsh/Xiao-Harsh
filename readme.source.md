@@ -129,9 +129,9 @@
 ```aura width=860 height=140
 (function() {
   var stats = [
-    { label: 'Repos', value: '16', color: '#60a5fa' },
-    { label: 'Account Age', value: '759', color: '#a78bfa' },
-    { label: 'Commits', value: '163', color: '#34d399' },
+    { label: 'Repos', value: '17', color: '#60a5fa' },
+    { label: 'Account Age', value: '760', color: '#a78bfa' },
+    { label: 'Commits', value: '165', color: '#34d399' },
   ];
 
  return (
